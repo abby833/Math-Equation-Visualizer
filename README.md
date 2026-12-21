@@ -37,6 +37,8 @@ A desktop application written in C++ using **WinBGIm** that parses raw mathemati
 - **Space** — Reset view to center
 - **ESC** — Save formula to history and return to the main screen
 
+![Formula Preview](assets/poza.jpg)
+
 ## Project Structure
 ```text
 ├── main.cpp           # Application entry point and window initialization
